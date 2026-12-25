@@ -38,16 +38,15 @@ python PathNet/visualizer_tojit.py
 
 > **Note:** This script will utilize `torch.jit.trace` to generate a model file that can be directly invoked by LibTorch, allowing you to seamlessly integrate it into our ROS program.
 
-## 3. Checkout our experiment logs
-To check similar results in table Table.S1 and Fig.S2 of Supplementary Materials, we provide:<br>
-1. Detailed eval log [`model.pkl.txt`](deepPathPlan/models/model.pkl.txt).
-2. Detailed training log [`model.pklStep.txt`](deepPathPlan/models/model.pklStep.txt).
-3. Reproduced model [`model.pkl`](https://drive.google.com/file/d/13o9flu4yo451FzMRhiEFF8PYq2dcNoDo/view?usp=sharing).
+## 3. Experiment logs and model
 
-> **Note:**  
-> Please note that slight differences in the results compared to the paper are normal, due to variations in training configuration and package versions.<br>
-> For example, the batch size (`bz`) is set to 32 in this repo for easier reproduction on GPUs with 16 GB memory (the bz used in the paper is 64 based on 32 GB memory).  
+1. Training log [`model.pkl.txt`](deepPathPlan/models/model.pkl.txt)
+2. Validation log [`model.pklStep.txt`](deepPathPlan/models/model.pklStep.txt)
+3. Reproduced model [`model.pkl`](https://drive.google.com/file/d/13o9flu4yo451FzMRhiEFF8PYq2dcNoDo/view?usp=sharing)
 
+> Results may vary with training settings and package versions. For 16 GB GPUs, the training script defaults to a batch size of 32. The paper used 64.
+
+Parts of [`resnet.py`](deepPathPlan/PathNet/resnet.py) are adapted from [kuangliu/pytorch-cifar](https://github.com/kuangliu/pytorch-cifar) under the [MIT license](deepPathPlan/PathNet/LICENSE.pytorch-cifar).
 
 ## 4. Contact
 

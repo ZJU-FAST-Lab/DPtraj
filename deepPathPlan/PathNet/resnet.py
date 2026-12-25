@@ -27,6 +27,12 @@ def filter(opState, kernelsize=5):
     
 
     return newOpState
+
+
+# BasicBlock, Bottleneck, ResNet, the ResNet factory functions and test()
+# are adapted from kuangliu/pytorch-cifar, models/resnet.py.
+# https://github.com/kuangliu/pytorch-cifar/blob/882d877b8c816d85663a918015b9bacc07574fe2/models/resnet.py
+# Copyright (c) 2017 liukuang. MIT license, see LICENSE.pytorch-cifar.
 class BasicBlock(nn.Module):
     expansion = 1
 
